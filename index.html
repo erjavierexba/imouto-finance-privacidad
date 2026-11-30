@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imouto Finance · Política de privacidad</title>
+<style>
+  :root { --ink: #3a2230; --soft: #6e5562; --rose: #c12662; --paper: #fffafc; --line: #f0d9e3; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { margin: 0 0 4px; font-size: 2rem; }
+  h2 { margin: 36px 0 8px; font-size: 1.25rem; color: var(--rose); }
+  h3 { margin: 20px 0 4px; font-size: 1.05rem; }
+  p, li { color: var(--ink); }
+  .meta { color: var(--soft); margin: 0 0 24px; }
+  .summary { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+  .summary li { margin: 4px 0; }
+  code { background: #fbeef4; padding: 1px 5px; border-radius: 6px; font-size: .92em; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
+  a { color: var(--rose); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad de Imouto Finance</h1>
+  <p class="meta">Old Bear Studios · Última actualización: 30 de noviembre de 2026</p>
+
+  <div class="summary">
+    <strong>En resumen</strong>
+    <ul>
+      <li>Tus datos se guardan <strong>solo en tus dispositivos</strong>: tu PC y, si la usas, la app del móvil.</li>
+      <li><strong>No tenemos servidores</strong> ni cuentas de usuario. Old Bear Studios no recibe ningún dato tuyo.</li>
+      <li><strong>Sin publicidad, sin analítica y sin rastreo.</strong> No vendemos ni cedemos datos a nadie.</li>
+      <li>El móvil y el PC se sincronizan <strong>por tu red local</strong>, cifrados con una clave que solo conocen tus dispositivos.</li>
+      <li>Las conexiones con Google (Gmail, Calendar) son <strong>opcionales</strong>, van directamente de tu móvil a Google y las puedes retirar cuando quieras.</li>
+    </ul>
+  </div>
+
+  <h2>1. Quién es el responsable</h2>
+  <p>Imouto Finance es una aplicación de Old Bear Studios. La aplicación funciona sin servidores propios: el tratamiento de tus datos ocurre en tus dispositivos y bajo tu control. Para cualquier consulta sobre privacidad puedes escribirnos a <a href="mailto:oldbearboi@gmail.com">oldbearboi@gmail.com</a>.</p>
+
+  <h2>2. Qué datos guarda la aplicación y dónde</h2>
+
+  <h3>En el PC (Windows y Linux)</h3>
+  <p>La aplicación de escritorio guarda en un archivo de base de datos dentro de tu perfil de usuario (en Windows, en la carpeta de datos de la aplicación):</p>
+  <ul>
+    <li>Tus movimientos (importe, fecha, comercio, categoría, etiquetas y notas), cuentas, bolsas de gasto, promesas, pactos, rutinas y recuerdos.</li>
+    <li>Los cumpleaños que apuntes: nombre, relación (por ejemplo, «hermana» o «gato») y día y mes, sin año.</li>
+    <li>Tus ajustes, como cuántas personas viven en casa o cómo se corta el mes.</li>
+    <li>La clave de emparejamiento con el móvil, en un archivo de configuración de tu perfil.</li>
+  </ul>
+  <p>Estos datos no salen del PC salvo para sincronizarse con tu móvil (apartado 3) o cuando tú exportas una consulta a Excel, que se guarda donde elijas.</p>
+
+  <h3>En el móvil (Android)</h3>
+  <ul>
+    <li><strong>Notificaciones de tus apps bancarias y de pago.</strong> Si le das permiso de acceso a notificaciones, la app lee <em>solo</em> los avisos de las aplicaciones que tú elijas para apuntar el importe y el comercio de cada compra. Los avisos de seguridad (códigos, autorizaciones, alertas de fraude) se ignoran y no se guardan. Si activas el registro de diagnóstico, se guarda en el móvil el texto de esos avisos para poder revisar qué se detectó; puedes desactivarlo y borrarlo.</li>
+    <li><strong>Calendario del teléfono (opcional).</strong> Si das el permiso, lee tus eventos para recordártelos. No los modifica ni los envía a ningún sitio.</li>
+    <li>Los mismos tipos de datos que en el PC (movimientos, bolsas, rutinas, cumpleaños, ajustes), guardados en la memoria privada de la app.</li>
+  </ul>
+
+  <h3>Conexiones opcionales con Google (solo desde el móvil)</h3>
+  <p>Solo se activan si tú lo pides, con la pantalla de permisos de Google:</p>
+  <ul>
+    <li><strong>Gmail, solo lectura</strong> (<code>gmail.readonly</code>): busca facturas, recibos, pedidos y pagos. De cada correo detectado se guarda en el móvil el remitente, el asunto, un fragmento, el importe y el comercio, para relacionarlo con tus movimientos. La app no envía, borra ni modifica correos.</li>
+    <li><strong>Google Calendar</strong> (<code>calendar.events</code>): si lo activas, apunta en tu calendario los cumpleaños de los tuyos y los borra si los quitas de la app.</li>
+    <li><strong>Tu cumpleaños de Google</strong> (<code>user.birthday.read</code>): si pulsas «Leer de Google», lo lee una vez para felicitarte.</li>
+  </ul>
+  <p>Estas comunicaciones van directamente entre tu móvil y Google, con tu cuenta. Old Bear Studios no las ve ni recibe nada de ellas. Puedes retirar el acceso en cualquier momento desde la app o en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. El uso de la información recibida de las API de Google se ajusta a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos sus requisitos de uso limitado.</p>
+
+  <h2>3. Sincronización entre el móvil y el PC</h2>
+  <ul>
+    <li>Ocurre <strong>solo en tu red local</strong> (la Wi-Fi de casa), nunca a través de internet ni de servidores de terceros.</li>
+    <li>Cada envío va cifrado (AES-GCM) con una clave de emparejamiento generada en tu PC que solo tienen tus dispositivos.</li>
+    <li>Para recibir al móvil, la aplicación de escritorio escucha en un puerto de tu red local. En Windows, la regla del cortafuegos se limita a <strong>redes privadas</strong>.</li>
+  </ul>
+
+  <h2>4. Lo que no hacemos</h2>
+  <ul>
+    <li>No hay registro, cuentas ni inicio de sesión con nosotros.</li>
+    <li>No incluimos publicidad, analítica, telemetría ni kits de rastreo de terceros.</li>
+    <li>No usamos tus datos para perfiles comerciales ni los vendemos, alquilamos o cedemos.</li>
+    <li>La «imouto» y sus comentarios funcionan dentro de la app, sin enviar tus datos a servicios de inteligencia artificial.</li>
+  </ul>
+
+  <h2>5. Cuánto tiempo se guardan y cómo borrarlos</h2>
+  <p>Tus datos se guardan mientras los tengas en la aplicación. Puedes borrar movimientos, cumpleaños, recuerdos y demás desde la propia app. Al desinstalar la versión de Microsoft Store, Windows elimina los datos de la aplicación. En otras instalaciones puedes borrar la carpeta de datos de Imouto Finance de tu perfil. En Android, desinstalar la app o borrar sus datos lo elimina todo del teléfono.</p>
+
+  <h2>6. Tus derechos</h2>
+  <p>Como tus datos están en tus dispositivos y no en los nuestros, puedes consultarlos, corregirlos, exportarlos y borrarlos directamente desde la aplicación. Si tienes cualquier duda, o quieres ejercer tus derechos según el Reglamento General de Protección de Datos (RGPD), escríbenos a <a href="mailto:oldbearboi@gmail.com">oldbearboi@gmail.com</a>. También puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>).</p>
+
+  <h2>7. Seguridad</h2>
+  <p>La sincronización va cifrada y limitada a tu red local. En el móvil puedes exigir desbloqueo para abrir la app y ocultar importes en la pantalla de bloqueo, y en el PC hay un modo discreto que oculta las cantidades. La seguridad de los datos guardados depende también de la de tus dispositivos: te recomendamos protegerlos con contraseña o bloqueo de pantalla.</p>
+
+  <h2>8. Menores</h2>
+  <p>Imouto Finance no está dirigida a menores de 14 años.</p>
+
+  <h2>9. Cambios en esta política</h2>
+  <p>Si cambia la forma en que la aplicación trata tus datos, actualizaremos esta página y la fecha de arriba.</p>
+
+  <hr>
+
+  <h2 lang="en">Summary in English</h2>
+  <div lang="en">
+    <p>Imouto Finance (Old Bear Studios) keeps all your data on your own devices. We run no servers, have no user accounts, and include no ads, analytics or tracking. We never receive, sell or share your data.</p>
+    <p>The phone and PC apps sync only over your local network, encrypted with a key known only to your devices. On Android, the app reads notifications only from the banking and payment apps you choose, and can optionally connect to Google (Gmail read-only to detect receipts, Calendar to add birthdays, and your Google birthday). Those connections go directly between your phone and Google and can be revoked at any time. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+    <p>You can delete your data from within the app or by uninstalling it. Contact: <a href="mailto:oldbearboi@gmail.com">oldbearboi@gmail.com</a>.</p>
+  </div>
+</main>
+</body>
+</html>
